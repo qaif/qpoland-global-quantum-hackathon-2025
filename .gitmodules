@@ -1,0 +1,54 @@
+[submodule "AES_Resource_Analyser.git"]
+	path = AES_Resource_Analyser.git
+	url = https://github.com/srisrh98-del/AES_Resource_Analyser.git
+[submodule "QGH_256.git"]
+	path = QGH_256.git
+	url = https://github.com/pranavishvar/QGH_256.git
+[submodule "Q_Szarlotka"]
+	path = Q_Szarlotka
+	url = https://github.com/mrodrise/Q_Szarlotka
+[submodule "Qubit-Quest"]
+	path = Qubit-Quest
+	url = https://github.com/aaron1-z/Qubit-Quest
+[submodule "Pictura-Quantica"]
+	path = Pictura-Quantica
+	url = https://github.com/Luxque/Pictura-Quantica
+[submodule "coherence_arcana"]
+	path = coherence_arcana
+	url = https://github.com/Aniket01/coherence_arcana
+[submodule "Quantum-Sudoku"]
+	path = Quantum-Sudoku
+	url = https://github.com/ziomek681/Quantum-Sudoku
+[submodule "quantum_minds"]
+	path = quantum_minds
+	url = https://github.com/clausia/quantum_minds
+[submodule "Quantum-for-Finance"]
+	path = Quantum-for-Finance
+	url = https://github.com/mgsein/Quantum-for-Finance
+[submodule "QPoland2025"]
+	path = QPoland2025
+	url = https://github.com/dorakingx/QPoland2025
+[submodule "QPoland-Hackathon-2025"]
+	path = QPoland-Hackathon-2025
+	url = https://github.com/Rudra1x/QPoland-Hackathon-2025
+[submodule "Global-Hackathon---QuAy"]
+	path = Global-Hackathon---QuAy
+	url = https://github.com/arife-16/Global-Hackathon---QuAy
+[submodule "QML-Molecular-Classification"]
+	path = QML-Molecular-Classification
+	url = https://github.com/jajapuramshivasai/QML-Molecular-Classification
+[submodule "QPoland-Hackathon"]
+	path = QPoland-Hackathon
+	url = https://github.com/nandinii27/QPoland-Hackathon
+[submodule "QFennecs_QPoland-Global-Quantum-Hackathon"]
+	path = QFennecs_QPoland-Global-Quantum-Hackathon
+	url = https://github.com/HoceiniRihab/QFennecs_QPoland-Global-Quantum-Hackathon
+[submodule "QPoland-Quantum-for-Molecular-ML"]
+	path = QPoland-Quantum-for-Molecular-ML
+	url = https://github.com/maralmk/QPoland-Quantum-for-Molecular-ML-
+[submodule "qpoland-quantum-hackathon"]
+	path = qpoland-quantum-hackathon
+	url = https://github.com/Quantum-Buddies/qpoland-quantum-hackathon
+[submodule "sqd_examples"]
+	path = sqd_examples
+	url = https://github.com/Gopal-Dahale/Tangelo
